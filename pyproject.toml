@@ -1,0 +1,13 @@
+[project]
+name = "30-days-of-ai-engineering"
+version = "0.1.0"
+description = "A 30-day hands-on journey from full-stack development to AI engineering."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "tiktoken>=0.8.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
