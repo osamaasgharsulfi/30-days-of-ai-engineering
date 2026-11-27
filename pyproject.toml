@@ -5,7 +5,9 @@ description = "A 30-day hands-on journey from full-stack development to AI engin
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi>=0.165.0",
     "tiktoken>=0.8.0",
+    "uvicorn[standard]>=0.54.0",
 ]
 
 [tool.ruff]
